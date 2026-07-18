@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "876756533478",
+    "project_id": "easydent-v2",
+    "storage_bucket": "easydent-v2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876756533478:android:b2b05c752ca73619f27b27",
+        "android_client_info": {
+          "package_name": "com.easydent.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpxUz3SMlsjhaxHSLlCh5MM6s792ujYEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
